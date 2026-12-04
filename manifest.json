@@ -1,0 +1,38 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icons/fn-128.png",
+         "16": "icons/fn-16.png",
+         "32": "icons/fn-32.png",
+         "48": "icons/fn-48.png"
+      },
+      "default_title": "Font Picker"
+   },
+   "author": "Font Picker",
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "js": [ "content.js" ],
+      "matches": [ "http://*/*", "https://*/*" ],
+      "run_at": "document_idle"
+   } ],
+   "description": "Speed up your design workflow!",
+   "homepage_url": "https://fonts.google.com",
+   "host_permissions": [ "http://*/*", "https://*/*" ],
+   "icons": {
+      "128": "icons/fn-128.png",
+      "16": "icons/fn-16.png",
+      "32": "icons/fn-32.png",
+      "48": "icons/fn-48.png"
+   },
+   "manifest_version": 3,
+   "name": "Font Picker",
+   "permissions": [ "activeTab", "tabs", "storage", "scripting", "declarativeNetRequest", "webNavigation" ],
+   "short_name": "Font Picker",
+   "version": "1.0.0",
+   "web_accessible_resources": [ {
+      "matches": [ "http://*/*", "https://*/*" ],
+      "resources": [ "icons/*" ]
+   } ]
+}
