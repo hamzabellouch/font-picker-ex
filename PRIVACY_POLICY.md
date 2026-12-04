@@ -46,6 +46,9 @@ Font Picker requests only the permissions required to inspect fonts and styleshe
 **E. Host Permissions (`http://*/*`, `https://*/*`)**
 - **Purpose:** Allows inspecting fonts and fetching referenced CSS/font resources on standard webpages you visit when using the inspector.
 
+**F. Browser Specific Settings (Firefox Gecko ID: `font-picker@extension.local`)**
+- **Purpose:** Required by Mozilla Firefox for add-on identification, sandboxing, and Manifest V3 compliance.
+
 
 ### 4. Safety & Content Handling Policy:
 
@@ -74,6 +77,7 @@ Font Picker complies with modern web extension security, sandbox, and Content Se
 You maintain total control over Font Picker. You may review, disable, or remove the extension at any time:
 
 - **Chromium Browsers (Chrome, Edge, Brave, Opera, Vivaldi):** Navigate to `chrome://extensions/` (or `edge://extensions/`), locate **Font Picker**, and toggle it off or click **Remove**.
+- **Mozilla Firefox:** Navigate to `about:addons` > **Extensions**, locate **Font Picker**, and choose **Disable** or **Remove**.
 
 
 ### 8. Contact & Support:
@@ -135,6 +139,9 @@ If you have any questions, feedback, or concerns regarding this Privacy Policy o
 **هـ. أذونات المضيف (`http://*/*`, `https://*/*`)**
 * **الغرض:** السماح بفحص الخطوط وقراءة موارد CSS والخطوط المرتبطة بصفحات الويب التي تزورها عند استخدام الأداة.
 
+**و. معرف موزيلا فايرفوكس (`font-picker@extension.local`)**
+* **الغرض:** مطلوب من قبل متصفح فايرفوكس لتعريف الإضافة وضمان توافقها الكامل مع بيئة ومعايير Manifest V3.
+
 
 ### ٤. سياسة الأمان ومحاصرة البيانات:
 
@@ -160,6 +167,7 @@ If you have any questions, feedback, or concerns regarding this Privacy Policy o
 
 يمكنك تعطيل أو حذف الإضافة في أي وقت عبر إعدادات المتصفح:
 * **متصفحات كروم وإيدج وبريف وأوبرا:** اذهب إلى `chrome://extensions/` (أو `edge://extensions/`)، وابحث عن **Font Picker** واختر إزالة (Remove).
+* **متصفح فايرفوكس:** اذهب إلى `about:addons` > **Extensions**، وابحث عن **Font Picker** واختر إزالة (Remove).
 
 
 ### ٨. التواصل والدعم:

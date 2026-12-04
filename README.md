@@ -2,7 +2,7 @@
 
 A fast, lightweight, privacy-conscious browser extension engineered to speed up your design workflow by inspecting, identifying, and analyzing typography and font families directly on any webpage.
 
-Compatible with all major Chromium-based browsers: **Chrome, Brave, Edge, Opera, Vivaldi**.
+Compatible with all major browsers: **Chrome, Brave, Edge, Opera, Vivaldi (Chromium-based)** and **Mozilla Firefox**.
 
 
 
@@ -20,12 +20,20 @@ Compatible with all major Chromium-based browsers: **Chrome, Brave, Edge, Opera,
 
 ```text
 Font Picker/
-├── icons/             # Extension logo & action icons (16px to 128px PNGs)
+├── chromium/          # Extension build directory for Chrome, Brave, Edge, Opera, Vivaldi
+│   ├── icons/         # Extension logo & action icons (16px to 128px PNGs)
+│   ├── background.js  # Manifest V3 service worker managing tab activation & font requests
+│   ├── content.js     # Content script for DOM typography inspection and overlay rendering
+│   └── manifest.json  # Chromium Manifest V3 configuration (Service Worker)
+│
+├── firefox/           # Extension build directory for Mozilla Firefox
+│   ├── icons/         # Extension logo & action icons (16px to 128px PNGs)
+│   ├── background.js  # Manifest V3 background script managing tab activation & font requests
+│   ├── content.js     # Content script for DOM typography inspection and overlay rendering
+│   └── manifest.json  # Firefox Manifest V3 configuration (with Gecko ID)
+│
 ├── .gitignore         # Prevents tracking of temporary files and OS metadata
-├── background.js      # Manifest V3 service worker managing tab activation & font requests
-├── content.js         # Content script for DOM typography inspection and overlay rendering
 ├── LICENSE            # Apache 2.0 open-source license
-├── manifest.json      # Chromium Manifest V3 configuration
 ├── NOTICE             # Attribution and license notice
 ├── PRIVACY_POLICY.md  # Comprehensive dual-language privacy policy and data governance
 ├── README.md          # Project documentation, feature overview, and installation guide
@@ -46,10 +54,10 @@ Font Picker/
 
 3. Click **Load unpacked**.
 
-4. Select the `Font Picker` directory:
+4. Select the `chromium` directory:
 
 ```text
-Font Picker/
+chromium/
 ├── icons/
 ├── background.js
 ├── content.js
@@ -57,6 +65,22 @@ Font Picker/
 ```
 
 5. The extension is now loaded and visible in your browser toolbar!
+
+### <a name="ForMozillaFirefox"></a> 🦊 For Mozilla Firefox
+
+1. Open **Mozilla Firefox** and navigate to `about:debugging#/runtime/this-firefox`.
+2. Click **Load Temporary Add-on...**.
+3. Select the `manifest.json` file inside the `firefox` directory:
+
+```text
+firefox/
+└── manifest.json
+```
+
+4. The extension is now loaded and ready for immediate use.
+
+> [!NOTE]
+> For permanent installation in Firefox, the extension can be packaged and signed through [addons.mozilla.org](https://addons.mozilla.org) as an unlisted self-distributed add-on to generate a signed `.xpi` package.
 
 
 
