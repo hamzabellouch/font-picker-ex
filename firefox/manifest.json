@@ -14,7 +14,7 @@
    },
    "browser_specific_settings": {
       "gecko": {
-         "id": "font-picker@extension.local",
+         "id": "font-picker@tkno",
          "strict_min_version": "109.0"
       }
    },
