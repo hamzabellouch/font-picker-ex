@@ -4,6 +4,7 @@ A fast, lightweight, privacy-conscious browser extension engineered to speed up 
 
 Compatible with all major browsers: **Chrome, Brave, Edge, Opera, Vivaldi (Chromium-based)** and **Mozilla Firefox**.
 
+<img width="6000" height="3375" alt="font-picker" src="https://github.com/user-attachments/assets/da8f99eb-065a-431a-bcda-bed3783127d0" />
 
 
 ### <a name="Features"></a> ⭐ Features
